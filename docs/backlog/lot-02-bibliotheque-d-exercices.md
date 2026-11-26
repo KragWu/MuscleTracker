@@ -2,6 +2,7 @@
 
 > **Statut : archive de la revue statique du 2026-11-20. Les 11 issues ont été créées sur GitHub (#78 à #88).**
 > **GitHub est la source de vérité** : ce fichier n'est pas synchronisé avec les issues. Même fonctionnement que le [lot 1](lot-01-fondations.md). Les références `C1`, `U1`, etc. du texte correspondent aux numéros indiqués dans les titres ci-dessous.
+> **Re-revue du 2026-11-26** avant le passage en Backlog : voir le [procès-verbal](revue-2026-11-26-v0.2.0.md). Les corrections ont été reportées sur GitHub, pas dans ce fichier.
 
 Métadonnées communes : Epic `Bibliothèque d'exercices`, jalon `v0.2.0 - Bibliothèque d'exercices`, statut initial `New`.
 

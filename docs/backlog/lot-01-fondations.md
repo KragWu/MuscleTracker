@@ -2,6 +2,7 @@
 
 > **Statut : archive de la revue statique du 2026-11-20. Les 10 issues ont été créées sur GitHub (#68 à #77).**
 > **GitHub est la source de vérité** : ce fichier n'est pas synchronisé avec les issues. Il conserve la grille de revue et les décisions prises, et les références `F1`, `F2`, etc. du texte correspondent aux numéros indiqués dans les titres ci-dessous.
+> **Re-revue du 2026-11-26** avant le passage en Backlog : voir le [procès-verbal](revue-2026-11-26-v0.1.0.md). Les corrections ont été reportées sur GitHub, pas dans ce fichier.
 
 Métadonnées communes : label `Technical Recit`, Epic `Core technique`, jalon `v0.1.0 - Fondations`, statut initial `New`.
 

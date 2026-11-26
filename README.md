@@ -10,11 +10,13 @@ Application de préparation et de suivi de séances de musculation.
 ## Périmètre du MVP
 
 1. **Bibliothèque d'exercices** : mouvements prédéfinis, avec groupes musculaires et équipements nécessaires.
-2. **Programme de séance** (le planning viendra plus tard).
-3. **Suivi de séance**.
+2. **Préparation d'une séance** : exercices avec leurs cibles (séries, répétitions, charge), duplication d'une séance précédente.
+3. **Suivi de séance** : saisie des séries réalisées, avec les dernières valeurs connues.
 4. **Historique**.
 
-Hors MVP : graphiques de progression, planning, fonctionnement hors ligne (prévu au second incrément).
+Hors MVP : programmes (suites de séances dans le temps), séances d'endurance, graphiques de progression, fonctionnement hors ligne (prévu au second incrément).
+
+Le vocabulaire du projet est défini dans le [glossaire](docs/glossaire.md).
 
 ## Démarche
 
@@ -34,6 +36,8 @@ Un client Flutter pourra s'ajouter plus tard, à côté.
 ## Documentation
 
 - [Décisions d'architecture (ADR)](docs/adr/README.md)
+- [Glossaire](docs/glossaire.md)
+- [Feuille de route](docs/feuille-de-route.md)
 
 ## Suivi du projet
 

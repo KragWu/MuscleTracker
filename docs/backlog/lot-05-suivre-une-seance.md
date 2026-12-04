@@ -2,6 +2,7 @@
 
 > **Statut : archive de la revue statique du 2026-11-23. Les 14 issues ont été créées sur GitHub (#112 à #125).**
 > **GitHub est la source de vérité** : ce fichier n'est pas synchronisé avec les issues. Même fonctionnement que les lots [1](lot-01-fondations.md) à [4](lot-04-preparer-une-seance.md). Les références `T1`, `U7`, etc. du texte correspondent aux numéros indiqués dans les titres ci-dessous.
+> **Re-revue du 2026-12-04** avant le passage en Backlog : voir le [procès-verbal](revue-2026-12-04-v0.5.0.md). Les corrections ont été reportées sur GitHub, pas dans ce fichier.
 
 Métadonnées communes : Epic `Suivi de séance`, jalon `v0.5.0 - Suivi de séance`, statut initial `New`. Module : `strength`.
 

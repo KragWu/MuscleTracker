@@ -3,6 +3,7 @@
 > **Statut : archive de la revue statique du 2026-11-22. Les 11 issues ont été créées sur GitHub (#101 à #111).**
 > **GitHub est la source de vérité** : ce fichier n'est pas synchronisé avec les issues. Même fonctionnement que les lots [1](lot-01-fondations.md), [2](lot-02-bibliotheque-d-exercices.md) et [3](lot-03-gestion-utilisateur.md). Les références `S1`, `U5`, etc. du texte correspondent aux numéros indiqués dans les titres ci-dessous.
 > Ce lot **remplace** l'ancien brouillon « programmes de séance » : ce que nous appelions ainsi est une **séance** (voir le [glossaire](../glossaire.md) et l'[ADR-0011](../adr/0011-modules-et-vocabulaire-metier.md)).
+> **Re-revue du 2026-12-04** avant le passage en Backlog : voir le [procès-verbal](revue-2026-12-04-v0.4.0.md). Les corrections ont été reportées sur GitHub, pas dans ce fichier.
 
 Métadonnées communes : Epic `Préparation de séance`, jalon `v0.4.0 - Préparer une séance`, statut initial `New`. Module : `strength`.
 

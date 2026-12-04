@@ -1,6 +1,6 @@
 # Feuille de route
 
-> **Statut : mise à jour le 2026-11-26.** Le suivi précis des tâches est dans les **issues GitHub** et le projet « Muscle Tracker Project » ; cette page ne donne que la vue d'ensemble. Les dates ne sont pas fixées : la progression se mesure en jalons.
+> **Statut : mise à jour le 2026-12-04.** Le suivi précis des tâches est dans les **issues GitHub** et le projet « Muscle Tracker Project » ; cette page ne donne que la vue d'ensemble. Les dates ne sont pas fixées : la progression se mesure en jalons.
 
 ## Jalons du MVP
 
@@ -25,6 +25,7 @@
 | Fonctionnement hors ligne | Saisie de séance sans réseau, puis synchronisation | ADR à rédiger |
 | Supersets et minuteur | Blocs d'exercices enchaînés, minuteur de travail et de repos avec bips : PWA au mieux (écran allumé), bips écran verrouillé avec Flutter | [Supersets et minuteur](analyses/2026-11-supersets-et-minuteur.md) |
 | Client Flutter | Enregistrement GPS en direct, bips de minuteur écran verrouillé, meilleur hors ligne | [ADR-0002](adr/0002-pwa-puis-client-flutter.md) |
+| Interface en anglais | Seconde langue de l'interface ; le sélecteur de langue, masqué tant que seul le français existe, apparaîtra alors | [Revue v0.3.0](backlog/revue-2026-12-04-v0.3.0.md) |
 | Interface d'administration | Saisie des exercices sans passer par les fichiers | Après le catalogue de départ |
 | Attributs d'exercice supplémentaires | Type de mouvement (poussée, tirage), exercice unilatéral, niveau de difficulté : écartés du catalogue de départ, ajout peu coûteux plus tard | [Revue v0.2.0](backlog/revue-2026-11-26-v0.2.0.md) |
 | Modèle économique | Offre gratuite et payante, **à décider avec de vrais usages** | [Modèle économique](analyses/2026-11-modele-economique.md) |

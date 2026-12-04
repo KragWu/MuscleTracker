@@ -2,6 +2,7 @@
 
 > **Statut : archive de la revue statique du 2026-11-21. Les 12 issues ont été créées sur GitHub (#89 à #100).**
 > **GitHub est la source de vérité** : ce fichier n'est pas synchronisé avec les issues. Même fonctionnement que les lots [1](lot-01-fondations.md) et [2](lot-02-bibliotheque-d-exercices.md). Les références `G1`, `U3`, etc. du texte correspondent aux numéros indiqués dans les titres ci-dessous.
+> **Re-revue du 2026-12-04** avant le passage en Backlog : voir le [procès-verbal](revue-2026-12-04-v0.3.0.md). Les corrections ont été reportées sur GitHub, pas dans ce fichier.
 
 Métadonnées communes : Epic `Gestion utilisateur`, statut initial `New`, jalon **`v0.3.0 - Identité utilisateur`**. Les jalons suivants ont été renumérotés : Programmes de séance `v0.4.0`, Suivi de séance `v0.5.0`, Historique `v0.6.0`, MVP `v1.0.0`.
 

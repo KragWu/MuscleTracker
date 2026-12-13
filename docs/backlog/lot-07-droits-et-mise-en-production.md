@@ -2,6 +2,7 @@
 
 > **Statut : archive de la revue statique du 2026-11-24. Les 22 issues ont été créées sur GitHub (#142 à #163).**
 > Même fonctionnement que les lots [1](lot-01-fondations.md) à [6](lot-06-historique.md). Une fois les issues créées, GitHub devient la source de vérité.
+> **Re-revue du 2026-12-13** avant le passage en Backlog : voir le [procès-verbal](revue-2026-12-13-v1.0.0.md). Les corrections ont été reportées sur GitHub, pas dans ce fichier.
 
 Métadonnées communes : Epic `Mise en production` (à créer dans le projet), jalon `v1.0.0 - MVP`, statut initial `New`. Modules : `users` et `strength` pour les droits sur les données ; transverse pour la mise en production.
 
@@ -85,7 +86,7 @@ flowchart LR
     U14 -.- M9
 ```
 
-Dépendances externes : #68 (back-end), #69 (PWA), #70 (contrat OpenAPI), #71 (pile locale), #72 (spike jeton Supabase), #73 (intégration continue), #89 à #91 (identité, utilisateur interne, sécurité de l'API), #93 et #94 (connexion et session), #96 et #97 (profil), #100 (page provisoire de confidentialité), #101 et #103 (séances), #112 à #114 (exécution), #126 à #130 (historique), #141 (parcours du lot 6). Les ADR [0006](../adr/0006-postgresql-spring-data-jdbc.md), [0007](../adr/0007-authentification-supabase.md) et [0008](../adr/0008-hebergement-preselection.md) sont complétés par ce lot, jamais réécrits.
+Dépendances externes : #68 (back-end), #69 (PWA), #70 (contrat OpenAPI), #71 (pile locale), #72 (spike jeton Supabase), #73 (intégration continue), #89 à #91 (identité, utilisateur interne, sécurité de l'API), #93 et #94 (connexion et session), #96 et #97 (profil), #100 (page provisoire de confidentialité), #101 et #103 (séances), #112 à #114 (exécution), #126 à #130 (historique), #141 (parcours du lot 6). Les ADR [0006](../adr/0006-postgresql-et-spring-data-jdbc.md), [0007](../adr/0007-authentification-avec-supabase-auth.md) et [0008](../adr/0008-hebergement-preselection.md) sont complétés par ce lot, jamais réécrits.
 
 ---
 
@@ -319,7 +320,7 @@ Dépendances externes : #68 (back-end), #69 (PWA), #70 (contrat OpenAPI), #71 (p
 
 **Label** : `Technical Recit` · Priority 🏔 High · Size 🐇 Small
 
-**Contexte.** L'[ADR-0007](../adr/0007-authentification-supabase.md) retient Supabase Auth mais laisse ouvert le mode de production : hébergé payant, auto-hébergé ou autre. Le plan gratuit n'a ni sauvegarde ni disponibilité garantie (pause après une semaine d'inactivité).
+**Contexte.** L'[ADR-0007](../adr/0007-authentification-avec-supabase-auth.md) retient Supabase Auth mais laisse ouvert le mode de production : hébergé payant, auto-hébergé ou autre. Le plan gratuit n'a ni sauvegarde ni disponibilité garantie (pause après une semaine d'inactivité).
 
 **À faire**
 - Relever **à la date du jour** les offres et prix (Supabase hébergé, auto-hébergement, solution de repli) dans une note de `docs/analyses/`, avec sources.

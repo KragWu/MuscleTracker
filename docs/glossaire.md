@@ -1,6 +1,6 @@
 # Glossaire
 
-> **Statut : validé le 2026-11-22, règle d'affichage des charges, états d'une séance et dernières valeurs connues précisés le 2026-12-04.** Ce glossaire fixe le **langage commun** du projet : un terme ne doit avoir qu'un seul sens dans la documentation, les issues, l'interface et le code.
+> **Statut : validé le 2026-11-22, règle d'affichage des charges, états d'une séance et dernières valeurs connues précisés le 2026-12-04, termes de l'historique ajoutés le 2026-12-13.** Ce glossaire fixe le **langage commun** du projet : un terme ne doit avoir qu'un seul sens dans la documentation, les issues, l'interface et le code.
 > La documentation est en français, le code en anglais (ADR-0009) : chaque terme indique donc son équivalent dans le code. La colonne « Périmètre » dit si le concept est dans le MVP ou réservé.
 
 ## Utilisateur et profil
@@ -35,6 +35,10 @@
 | **Répétitions réussies** | `completedReps` | Nombre de répétitions effectivement accomplies dans une série. | MVP |
 | **Charge** | `Load` | Valeur et unité de la charge (kilogrammes ou livres), telles que saisies. Les comparaisons et les volumes se calculent en kilogrammes (1 lb = 0,45359237 kg). | MVP |
 | **Dernières valeurs connues** | `LastPerformance` | Résultats de la **dernière réalisation de l'exercice par l'utilisateur, dans n'importe quelle séance terminée** (la plus récente par date de fin). Servent de repère à battre. | MVP (avec l'exécution) |
+| **Historique** | `History` | Ensemble des séances **terminées** de l'utilisateur, consultables en liste, en détail et par exercice. Les séances prévues ou en cours n'en font pas partie. | MVP (lot historique) |
+| **Durée d'une séance** | `duration` | Heure de fin moins heure de début. | MVP (lot historique) |
+| **Volume** | `volume` | Somme, sur les séries d'une séance (ou d'un exercice dans une séance), des répétitions réussies multipliées par la charge, calculée en kilogrammes puis affichée dans l'unité du profil. Les séries sans charge n'y contribuent pas. | MVP (lot historique) |
+| **Meilleures valeurs** | `PersonalBests` | Pour un exercice : charge maximale (avec le maximum de répétitions réussies à cette charge), répétitions maximales sur une série, volume maximal de l'exercice sur une séance. Les séries à zéro répétition sont exclues. | MVP (lot historique) |
 | **Duplication** | `duplicate` | Création d'une nouvelle séance à partir d'une précédente. | MVP |
 
 > **Note de code.** `Set` désignerait la collection du langage ; on écrit `WorkoutSet`. `Session` désignerait la connexion : on écrit `Workout`.

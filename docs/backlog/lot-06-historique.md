@@ -2,6 +2,7 @@
 
 > **Statut : archive de la revue statique du 2026-11-24. Les 16 issues ont été créées sur GitHub (#126 à #141).**
 > Même fonctionnement que les lots [1](lot-01-fondations.md) à [5](lot-05-suivre-une-seance.md). Une fois les issues créées, GitHub devient la source de vérité.
+> **Re-revue du 2026-12-13** avant le passage en Backlog : voir le [procès-verbal](revue-2026-12-13-v0.6.0.md). Les corrections ont été reportées sur GitHub, pas dans ce fichier.
 
 Métadonnées communes : Epic `Historique`, jalon `v0.6.0 - Historique`, statut initial `New`. Module : `strength`.
 

@@ -1,0 +1,71 @@
+name: Bug
+description: Signaler un comportement incorrect
+labels: ["Bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Rédige l'issue en français, avec les termes techniques en anglais.
+        Emploie le vocabulaire du [glossaire](https://github.com/KragWu/MuscleTracker/blob/master/docs/glossaire.md).
+
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Contexte
+      description: Où le problème apparaît-il, et quel est son impact ?
+    validations:
+      required: true
+
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Étapes de reproduction
+      description: Étapes numérotées permettant de reproduire le bug de façon certaine.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Comportement attendu
+    validations:
+      required: true
+
+  - type: textarea
+    id: observe
+    attributes:
+      label: Comportement observé
+    validations:
+      required: true
+
+  - type: textarea
+    id: environnement
+    attributes:
+      label: Environnement
+      description: Navigateur, système, version de l'application (tag `vX.Y.Z` ou commit).
+
+  - type: textarea
+    id: criteres
+    attributes:
+      label: Critères d'acceptation
+      description: Résultat vérifiable après correction, à couvrir par un test de non-régression.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: revue
+    attributes:
+      label: Revue statique (auteur)
+      description: Coche chaque point après relecture.
+      options:
+        - label: "Clarté : le bug est décrit sans ambiguïté, termes du glossaire"
+          required: true
+        - label: "Reproduction : les étapes permettent de reproduire le bug"
+          required: true
+        - label: "Testabilité : un test de non-régression peut être écrit avant la correction"
+          required: true
+        - label: "Périmètre : ce qui n'est pas corrigé ici est explicite"
+          required: true

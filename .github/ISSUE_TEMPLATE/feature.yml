@@ -1,0 +1,81 @@
+name: Fonctionnalité
+description: Décrire une fonctionnalité visible par l'utilisateur
+labels: ["Enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Rédige l'issue en français, avec les termes techniques en anglais.
+        Emploie le vocabulaire du [glossaire](https://github.com/KragWu/MuscleTracker/blob/master/docs/glossaire.md) (par exemple `Workout`, `WorkoutSet`, « programme »).
+        Avant création, relis-la avec la [grille de revue statique](https://github.com/KragWu/MuscleTracker/blob/master/docs/adr/0009-conventions-de-travail.md) (ADR-0009).
+
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Contexte
+      description: Pourquoi cette issue existe-t-elle ? Quel besoin ou quel risque traite-t-elle ?
+    validations:
+      required: true
+
+  - type: textarea
+    id: a-faire
+    attributes:
+      label: À faire
+      description: Liste des tâches, en langage clair.
+    validations:
+      required: true
+
+  - type: textarea
+    id: criteres
+    attributes:
+      label: Critères d'acceptation
+      description: Vérifiables de façon objective (Given/When/Then ou liste). Prévoir au moins un cas nominal et un cas d'erreur.
+      placeholder: |
+        - *Given* ..., *When* ..., *Then* ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependances
+    attributes:
+      label: Dépendances
+      description: Issues ou ADR qui doivent être traités avant. Écrire « Aucune » si c'est le cas.
+    validations:
+      required: true
+
+  - type: textarea
+    id: hors-perimetre
+    attributes:
+      label: Hors périmètre
+      description: Ce que cette issue ne traite pas, explicitement.
+    validations:
+      required: true
+
+  - type: textarea
+    id: adr
+    attributes:
+      label: ADR liés
+      description: ADR applicables, ou nouvel ADR à prévoir si une décision d'architecture est prise.
+
+  - type: checkboxes
+    id: revue
+    attributes:
+      label: Revue statique (auteur)
+      description: "Coche chaque point après relecture. Référence ISTQB : revue de type walkthrough, avec liste de contrôle."
+      options:
+        - label: "Clarté : titre et description compréhensibles sans contexte, termes du glossaire, aucune ambiguïté"
+          required: true
+        - label: "Valeur : le besoin ou le risque traité est explicite"
+          required: true
+        - label: "Critères d'acceptation : objectifs et vérifiables, avec cas nominal et cas d'erreur (valeurs limites si pertinent)"
+          required: true
+        - label: "Testabilité : niveau de test et résultat attendu identifiables, test écrit avant le code possible"
+          required: true
+        - label: "Taille (INVEST) : indépendante, négociable, à valeur, estimable, petite, testable"
+          required: true
+        - label: "Dépendances : explicites, sans cycle, issues liées"
+          required: true
+        - label: "Cohérence : respecte les ADR, ou impose un nouvel ADR"
+          required: true
+        - label: "Périmètre : hors périmètre explicite ; exigences non fonctionnelles (sécurité, performance, accessibilité) traitées ou exclues"
+          required: true

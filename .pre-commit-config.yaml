@@ -1,0 +1,8 @@
+# Configuration du framework pre-commit (voir docs/securite-depot.md).
+# Installation une fois par clone : `pre-commit install`
+# Vérification manuelle sur tout le dépôt : `pre-commit run --all-files`
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks

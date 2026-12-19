@@ -81,7 +81,7 @@ podman machine ssh supabase 'cd ~/muscletracker && SUPABASE_EXPERIMENTAL_STACK_E
 podman machine ssh supabase 'cd ~/muscletracker && ~/.local/bin/podman-compose stop'
 ```
 
-Les comptes créés et les données de la base sont conservés. Vérifié : un compte de test se connecte encore après un arrêt puis un redémarrage.
+Les comptes créés et les données de la base sont conservés. Vérifié dans la VM `supabase`, après un arrêt de la pile, de la base applicative puis de la VM : un compte de test se connecte encore et une ligne de la base applicative est toujours présente.
 
 ## Réinitialiser (efface les données)
 
@@ -97,9 +97,7 @@ Base applicative :
 podman machine ssh supabase 'cd ~/muscletracker && ~/.local/bin/podman-compose down -v'
 ```
 
-Vérifié : après `stack destroy`, la connexion avec un compte existant renvoie `Invalid login credentials`.
-
-> **Non vérifié** : les commandes `podman-compose stop` et `podman-compose down -v` dans la VM n'ont pas encore été exécutées. La suppression du volume de la base applicative est vérifiée sur la machine Podman par défaut, pas dans la VM.
+Vérifié dans la VM `supabase` : après `stack destroy`, la connexion avec un compte existant renvoie `Invalid login credentials` ; après `podman-compose down -v`, le volume `muscletracker-db` est supprimé et la table de test n'existe plus au redémarrage.
 
 ## Ressources
 

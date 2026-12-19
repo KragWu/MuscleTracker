@@ -68,8 +68,11 @@ podman machine ssh supabase 'cd ~/muscletracker && SUPABASE_EXPERIMENTAL_STACK_E
 
 Vérification :
 
-- Base applicative : `pg_isready` dans le conteneur `muscletracker-postgres`, ou une connexion à `127.0.0.1:54340`.
-- Authentification : `curl http://127.0.0.1:54321/auth/v1/health` doit répondre `200`. Le service se lance à la première requête.
+```bash
+scripts/verifier-pile-locale.sh
+```
+
+Le script contrôle la VM, la base applicative (conteneur `healthy`, port `54340`) et l'authentification (santé en `200`, création puis connexion d'un compte de test). Il supprime le compte de test à la fin et renvoie un code non nul en cas d'échec. Le service d'authentification se lance à la première requête.
 
 ## Arrêter sans perdre les données
 

@@ -16,6 +16,7 @@ Les décisions d'architecture et d'outils sont dans `docs/adr/` (index : `docs/a
 - Back-end Kotlin, Spring Boot MVC (threads virtuels, pas de WebFlux), PostgreSQL avec Spring Data JDBC et Liquibase.
 - Architecture hexagonale en monolithe modulaire, frontières vérifiées par ArchUnit. Pas de micro-services. Modules : `catalog` et `users` (MVP), `strength` pour les séances de musculation (MVP), `endurance` et `programs` réservés pour plus tard. Ce découpage est fixé par l'ADR-0011 : il précise la liste initiale de l'ADR-0005 (`catalog`, `programs`, `sessions`, `users`), qui était une proposition de l'assistant. Les modules réservés ne sont créés que lorsque leur première issue démarre.
 - Authentification : Supabase Auth (CLI en local), le back-end est un resource server qui valide des JWT OIDC. Une table d'utilisateurs interne relie l'identifiant interne au `sub` du jeton : ne jamais utiliser l'identifiant du fournisseur comme clé métier.
+- Pile locale (base applicative PostgreSQL et Supabase Auth, dans une VM Podman) : voir `docs/developpement-local.md` ; vérification avec `scripts/verifier-pile-locale.sh`.
 - Hébergement : présélection seulement (ADR-0008 « Proposée »), à confirmer au premier déploiement. Ne pas présenter ces choix comme définitifs.
 
 ## Vocabulaire

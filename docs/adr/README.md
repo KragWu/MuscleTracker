@@ -15,6 +15,7 @@ Chaque décision structurante du projet est consignée dans un fichier, selon le
 | [0009](0009-conventions-de-travail.md) | Conventions de travail | Acceptée |
 | [0010](0010-strategie-de-test.md) | Stratégie de test | Acceptée (outil de test du front à compléter) |
 | [0011](0011-modules-et-vocabulaire-metier.md) | Modules métier et vocabulaire | Acceptée |
+| [0012](0012-moteur-de-conteneurs-et-pile-locale.md) | Moteur de conteneurs et pile locale de développement | Proposée |
 
 ## À rédiger
 

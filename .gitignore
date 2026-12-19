@@ -231,3 +231,6 @@ local-data
 # Supabase CLI (local stack)
 supabase/.temp/
 supabase/.branches/
+
+# Fichier parasite créé par une redirection vers NUL sous Windows
+/NUL

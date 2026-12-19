@@ -1,6 +1,6 @@
 # ADR-0012 : Moteur de conteneurs et pile locale de développement
 
-- **Statut** : Proposée
+- **Statut** : Acceptée
 - **Date** : 2026-12-16
 
 ## Contexte

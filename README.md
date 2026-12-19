@@ -36,6 +36,7 @@ Un client Flutter pourra s'ajouter plus tard, à côté.
 ## Documentation
 
 - [Décisions d'architecture (ADR)](docs/adr/README.md)
+- [Développement local](docs/developpement-local.md) : démarrer la base et l'authentification
 - [Glossaire](docs/glossaire.md)
 - [Feuille de route](docs/feuille-de-route.md)
 

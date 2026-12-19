@@ -1,0 +1,39 @@
+# Pile locale de développement de MuscleTracker (issue #71).
+#
+# Contient uniquement la base applicative PostgreSQL. La pile d'authentification
+# est fournie par la CLI Supabase (`supabase start`, voir supabase/config.jsonc).
+#
+# Usage (depuis la racine du projet) :
+#   podman compose up -d      # démarrer (ou `docker compose up -d`)
+#   podman compose down       # arrêter, données conservées
+#   podman compose down -v    # arrêter ET effacer la base applicative
+#
+# Les variables sont lues dans `.env` si ce fichier existe ; sinon les valeurs
+# par défaut ci-dessous s'appliquent. Ce sont des valeurs de développement local
+# uniquement : ne jamais les réutiliser en production.
+
+services:
+  postgres:
+    # Version figée : ne pas utiliser de tag flottant (`latest`, `17`).
+    image: docker.io/library/postgres:17.5-alpine
+    container_name: muscletracker-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-muscletracker}
+      POSTGRES_USER: ${DB_USERNAME:-muscletracker}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-muscletracker-local}
+    ports:
+      # Port distinct de celui de Supabase (54322) et du 5432 par défaut,
+      # pour éviter les conflits avec un PostgreSQL déjà installé sur le poste.
+      - "${DB_PORT:-54340}:5432"
+    volumes:
+      - muscletracker-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  muscletracker-db:
+    name: muscletracker-db

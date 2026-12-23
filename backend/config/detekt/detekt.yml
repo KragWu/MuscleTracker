@@ -1,0 +1,2 @@
+# Configuration de detekt : complète les règles par défaut (buildUponDefaultConfig = true).
+# Ne surcharger ici que les règles dont on a justifié l'écart.

@@ -6,7 +6,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 MuscleTracker : application de préparation et de suivi de séances de musculation (mobile pendant la séance, ordinateur ou tablette pour consulter l'évolution). Le projet a été **réinitialisé** sur la branche `dev/kragwu/reborn` ; l'ancienne implémentation est conservée dans la branche `legacy` (ne pas s'en servir comme référence d'architecture).
 
-Le dépôt est en cours de remise en place : `backend/` et `web/` ne contiennent pour l'instant qu'un `README.md`. Il n'y a **pas encore de commandes de build ou de test** : ne pas en inventer, et mettre ce fichier à jour dès que les projets seront générés.
+Le dépôt est en cours de remise en place : `web/` ne contient pour l'instant qu'un `README.md` (pas encore de commandes pour le front : ne pas en inventer, et mettre ce fichier à jour à la génération du projet Angular).
+
+## Commandes du back-end
+
+À lancer depuis `backend/` (JDK 25 requis, Gradle vient du wrapper ; détails dans `backend/README.md` et ADR-0013) :
+
+- `./gradlew build` : compile, lint, teste, assemble.
+- `./gradlew test` : tests (JUnit, MockK, AssertJ, ArchUnit) et rapport JaCoCo.
+- `./gradlew ktlintCheck` / `./gradlew ktlintFormat` : style (ktlint, via son jar autonome). `./gradlew detekt` : analyse statique.
+- `./gradlew bootRun` : démarre l'API ; santé sur `/actuator/health`.
+- Un seul test : `./gradlew test --tests "fr.kragwu.muscletracker.architecture.ArchitectureTest"`.
 
 ## Source de vérité : les ADR
 

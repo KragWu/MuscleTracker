@@ -2,6 +2,35 @@
 
 API de MuscleTracker : **Kotlin**, **Spring Boot MVC** (threads virtuels), **PostgreSQL** avec **Spring Data JDBC**, en **architecture hexagonale** et **monolithe modulaire**.
 
-Ce dossier est volontairement vide pour l'instant : le projet sera généré dans une issue dédiée, en TDD.
+Le squelette ne contient pour l'instant que l'application, son point de santé et les tests d'architecture. La persistance et la sécurité sont ajoutées par les issues qui en ont besoin ; chaque module métier (`catalog`, `users`, `strength`) est créé quand sa première issue démarre.
 
-Décisions associées : [ADR-0004](../docs/adr/0004-kotlin-et-spring-boot-mvc.md), [ADR-0005](../docs/adr/0005-architecture-hexagonale-en-monolithe-modulaire.md), [ADR-0006](../docs/adr/0006-postgresql-et-spring-data-jdbc.md), [ADR-0010](../docs/adr/0010-strategie-de-test.md).
+## Prérequis
+
+Un **JDK 25** seulement. Gradle est téléchargé par le wrapper (`./gradlew`) à la première exécution. En local, les outils sont installés avec [vfox](https://vfox.dev) (`vfox install java@25` par exemple).
+
+## Commandes
+
+À lancer depuis `backend/` (sous Windows, `gradlew.bat` remplace `./gradlew`).
+
+| Commande | Effet |
+|---|---|
+| `./gradlew build` | Compile, lint, teste et assemble : la commande de référence |
+| `./gradlew test` | Lance les tests et produit le rapport JaCoCo (`build/reports/jacoco`) |
+| `./gradlew check` | Tests, ktlint et detekt, sans assemblage |
+| `./gradlew ktlintCheck` | Vérifie le style avec ktlint |
+| `./gradlew ktlintFormat` | Corrige le style automatiquement |
+| `./gradlew detekt` | Analyse statique avec detekt |
+| `./gradlew bootRun` | Démarre l'application sur le port 8080 |
+
+Point de santé : `GET http://localhost:8080/actuator/health` renvoie `200` et `{"status":"UP"}`.
+
+## Organisation
+
+- Package racine : `fr.kragwu.muscletracker`.
+- Chaque module métier aura trois sous-packages : `domain`, `application`, `adapter`.
+- Les frontières sont vérifiées par ArchUnit (`src/test/.../architecture`) : le domaine ne dépend ni de Spring ni des adaptateurs, et la couche application ne dépend pas des adaptateurs. Un test sur des classes fautives (`architecture/fixtures`) prouve que la règle échoue quand elle est violée.
+- Configuration detekt : `config/detekt/detekt.yml`.
+
+## Décisions associées
+
+[ADR-0004](../docs/adr/0004-kotlin-et-spring-boot-mvc.md), [ADR-0005](../docs/adr/0005-architecture-hexagonale-en-monolithe-modulaire.md), [ADR-0006](../docs/adr/0006-postgresql-et-spring-data-jdbc.md), [ADR-0010](../docs/adr/0010-strategie-de-test.md), [ADR-0011](../docs/adr/0011-modules-et-vocabulaire-metier.md), [ADR-0013](../docs/adr/0013-gradle-et-outils-de-qualite-du-back-end.md).

@@ -1,3 +1,12 @@
-spring.application.name=muscletracker
-spring.threads.virtual.enabled=true
-management.endpoints.web.exposure.include=health
+spring:
+  application:
+    name: muscletracker
+  threads:
+    virtual:
+      enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health

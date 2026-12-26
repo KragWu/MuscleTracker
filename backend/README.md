@@ -6,7 +6,9 @@ Le squelette ne contient pour l'instant que l'application, son point de santé e
 
 ## Prérequis
 
-Un **JDK 25** seulement. Gradle est téléchargé par le wrapper (`./gradlew`) à la première exécution. En local, les outils sont installés avec [vfox](https://vfox.dev) (`vfox install java@25` par exemple).
+Un **JDK 25** seulement. Il n'est pas nécessaire d'installer Gradle ni Maven : le wrapper (`./gradlew`) télécharge la version de Gradle fixée par le projet à la première exécution, ce qui garantit la même version sur tous les postes et en intégration continue.
+
+[vfox](https://vfox.dev) est un confort de développement, pas un prérequis du projet : il sert à installer le JDK (`vfox install java@25`). Un Gradle installé avec vfox n'est utile que pour recréer le wrapper (`gradle wrapper`) ou pour dépanner (voir ci-dessous).
 
 ## Commandes
 
@@ -23,6 +25,13 @@ Un **JDK 25** seulement. Gradle est téléchargé par le wrapper (`./gradlew`) �
 | `./gradlew bootRun` | Démarre l'application sur le port 8080 |
 
 Point de santé : `GET http://localhost:8080/actuator/health` renvoie `200` et `{"status":"UP"}`.
+
+## Dépannage
+
+Le premier lancement de `./gradlew` télécharge Gradle. Sur un poste où un antivirus ou un proxy intercepte le HTTPS, cela peut échouer :
+
+- `PKIX path building failed` : le JDK ne fait pas confiance au certificat présenté. Sous Windows, relancer avec `JAVA_OPTS="-Djavax.net.ssl.trustStoreType=Windows-ROOT"` pour utiliser le magasin de certificats du système.
+- `Downloading ... failed: timeout (10000ms)` : le téléchargement est trop lent pour le délai du wrapper (`networkTimeout` dans `gradle/wrapper/gradle-wrapper.properties`). Relancer, ou utiliser un Gradle 9.9.4 déjà installé (par exemple avec vfox) à la place du wrapper pour cette première fois.
 
 ## Organisation
 
